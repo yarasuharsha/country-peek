@@ -1,0 +1,44 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #0077cc;
+  color: white;
+}
+
+.header__brand {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.header__nav {
+  display: flex;
+  gap: 20px;
+  font-weight: 500;
+}
+
+.header__nav a {
+  color: white;
+}
+
+.search-bar {
+  padding: 20px;
+}
+
+.search-bar__input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.home {
+  padding: 20px;
+}
+
+.home__placeholder {
+  margin-top: 15px;
+  color: #666;
+}
